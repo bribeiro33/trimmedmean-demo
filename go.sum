@@ -1,0 +1,4 @@
+github.com/bribeiro33/trimmedmean v0.1.0 h1:mRzzvdp3I1j8bWYmxCxmTrYxyFS8lrFeN3BwvVVQEq8=
+github.com/bribeiro33/trimmedmean v0.1.0/go.mod h1:+DgOCrO5q/MGJpwz6vrrSOBb54yH3eiv9PPErz8cYvc=
+github.com/seehuhn/mt19937 v1.0.0 h1:r02DuVkQXfohssWZO8L/TeAlYOah7aNNubEHB/7Vtfs=
+github.com/seehuhn/mt19937 v1.0.0/go.mod h1:RikyXajNu+1Gqxm4hOacc3ckyWRd0usF6IkE3gnEcAM=
